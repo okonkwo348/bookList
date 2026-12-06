@@ -66,7 +66,7 @@ Welcome to the BookList API project! This is a Django-based RESTful API applicat
 ### Step 1: Clone the Repository
 Clone the repository to your local machine:
 ```bash
-git clone https://github.com/okonkwochi/BookList.git
+git clone https://github.com/okonkwo348/BookList.git
 cd BookList
 ```
 
@@ -140,7 +140,7 @@ python manage.py runserver
 ### Step 7: Set Up Git Remote
 Link to the GitHub repository:
 ```bash
-git remote add origin https://github.com/okonkwochi/BookList.git
+git remote add origin https://github.com/okonkwo348/BookList.git
 ```
 
 ### Step 8: Initialize Git and Push
@@ -184,7 +184,7 @@ git remote add origin https://github.com/okonkwochi/BookList.git
 This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details (if applicable).
 
 ## Contact
-- **Author**: Okonkwo Chi
+- **Author**: Okonkwo Emmanuel
 - **GitHub**: [https://github.com/okonkwochi](https://github.com/okonkwochi)
 - **Email**: [okonkwoemmanuel348@gmail.com](okonkwoemmanuel348@gmail.com) 
 
